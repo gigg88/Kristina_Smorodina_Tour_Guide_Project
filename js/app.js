@@ -82,7 +82,7 @@ function drawFood() {
 function drawHotels() {
   $("hotel-filter").innerHTML = Object.entries(CITIES).map(([id, c]) => `<button class="btn btn-line" data-filter="${id}" aria-pressed="${id === cityFilter}">${esc(c.name)}</button>`).join("");
   $("hotel-list").innerHTML = HOTELS.filter((h) => h.city === cityFilter).map((h) => {
-    const src = h.photo || (h.video ? `https://i.ytimg.com/vi/${h.video}/hqdefault.jpg` : "");
+    const src = h.photo || "";
     const chosen = trip.stops.some((s) => s.hotel === h.id);
     const pic = picture(h.name, src);
     return `<div class="col-sm-6 col-lg-4"><article class="tile">
