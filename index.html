@@ -1,254 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <title>Kris Smorodina</title>
-    <link rel="stylesheet" href="style.css" class="css">
-   
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kristina Smorodina | Tour guide in Uzbekistan</title>
+  <meta name="description" content="Day tours in Tashkent and guided trips through Samarkand, Bukhara and Khiva with Kristina Smorodina. Build your own programme and send an enquiry.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>   
-</body>
-
-<!--Navbar-->
 <header>
-<nav class="navbar navbar-expand-lg bg-body-tertiary py-5 text-uppercase">
-    <div class="container-fluid">
-      <a class="navbar-brand fw-bold border rounded p-3 border-info" href="#">Kristina Smorodina</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-center" id="navbarNavAltMarkup">
+  <nav class="navbar navbar-expand-lg sticky-top" id="nav">
+    <div class="container">
+      <a class="navbar-brand" href="#top"><img src="assets/logo.svg" alt="" width="40" height="40"> Kristina Smorodina</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
         <div class="navbar-nav">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-          <a class="nav-link" href="#">Hotels</a>
-          <a class="nav-link" href="#">Restaurants</a>
-          <a class="nav-link" href="#">Cities</a>
-          <a class="nav-link" href="#">About Us</a>
+          <a class="nav-link" href="#tours">Day tours</a>
+          <a class="nav-link" href="#food">Food</a>
+          <a class="nav-link" href="#hotels">Hotels</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#contact">Contact</a>
+          <a class="btn btn-main ms-lg-3" href="#planner">Plan your trip</a>
         </div>
       </div>
     </div>
   </nav>
 </header>
 
-<!--Main-->
-  <main>
-    <div class="container-fluid m-0 p-0"> <!--Header Subtext Discover the Beauty of Uzbekistan with Us-->
-      <img src="./assets/images/header-main.jpg" class="d-block mx-lg-auto img-fluid" alt="header picture" width="100%" loading="lazy"></div>
+<main id="top">
+  <section class="hero">
+    <div class="container">
+      <h1>Uzbekistan, with someone who lives here</h1>
+      <p>Spend a day in Tashkent or travel for a week through Samarkand, Bukhara and Khiva. Choose cities and activities, see the programme and the guide price, and Kristina takes care of hotels and trains.</p>
+      <a class="btn btn-main btn-lg" href="#planner">Build your trip</a>
+      <a class="btn btn-ghost btn-lg" href="#tours">See the day tours</a>
+    </div>
+  </section>
 
-      <div class="container-fluid m-0 p-0 px-4 py-5 text-start">
-        <div class="row">
-          <div class="col col-md-6">
-            <h2 class="header__headline fw-bold">Discover the Beauty of Uzbekistan with Us</h2>
-          </div>
-          <div class="col-md-6">
-            <p class="header_text">Embark on a journey through the rich history and stunning landscapes of Uzbekistan. Our expert guides will take you on an unforgettable adventure, exploring the vibrant cities of <b>Tashkent</b>, <b>Samarkand</b>, and <b>Bukhara</b>.</p>
-          </div>
+  <section class="container section" id="tours">
+    <h2>Day tours</h2>
+    <p class="lead-text">One city, one day. Take a tour as it is, or combine several into a complete trip and change whatever you like.</p>
+    <div class="row g-4" id="tour-list"></div>
+  </section>
+
+  <section class="section tinted" id="food">
+    <div class="container">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-5"><img class="photo" src="assets/web/restaurant.jpg" alt="Restaurant in Tashkent with ikat cushions and wooden tables" loading="lazy"></div>
+        <div class="col-lg-7">
+          <h2>Just come and eat</h2>
+          <p class="lead-text">You don't need a full tour. Kristina also joins you for a single meal, introduces the local cuisine and helps you order.</p>
+          <div id="food-list"></div>
+          <p class="small-note">Meals are paid separately, directly at the restaurant.</p>
         </div>
       </div>
+    </div>
+  </section>
 
-<!--Header picture Experience the Rich History and Culture of Tashkent on Our Guided Tours-->
-
-       <div class="container text-center">
-        <div class="row align-items-start">
-          <div class="col-12 col-md-6 col-sm-12 text-start">
-            <h2 class="guided-tours__header fw-bold text-uppercase">Experience the Rich History and Culture of Tashkent on our Guided Tours</h2>
-            <p class="guided-tours__text">Discover the hidden gems and historical significance of Tashkent with our expert travel guide. Immerse yourself in the vibrant culture and explore the iconic landmarks that make this city truly unique.</p>
-            <p class="guided-tours__price">prices starting from 50 Euro</p>
-          </div>
-          <div class="col col-md-6">
-            <img src="./assets/images/photo_2023-04-02_17-39-36.jpg" class="d-block mx-lg-auto img-fluid rounded-3" alt="Bootstrap Themes" loading="lazy">
+  <section class="container section" id="planner">
+    <h2>Plan your trip</h2>
+    <p class="lead-text">Add cities in the order you want to visit them. A second day in a city gives you room for more activities.</p>
+    <div class="row g-4">
+      <div class="col-lg-7 no-print">
+        <div class="panel">
+          <div class="row g-3">
+            <div class="col-sm-6"><label class="form-label" for="start">First day</label><input class="form-control" type="date" id="start"></div>
+            <div class="col-sm-6"><label class="form-label" for="people">Travellers</label><input class="form-control" type="number" id="people" min="1" step="1"></div>
           </div>
         </div>
-      </div>
-      
-      
-<!--Header picture UNCOVER THE BEAUTY OF SAMARKAND-->
-           
-      <div class="container text-center mt-5">
-        <div class="row">
-          <div class="col-12 col-md-6 col-sm-12 text-start">
-            <h2 class="guided-tours__header fw-bold text-uppercase">Uncover the Beauty of Samarkand</h2>
-            <p class="guided-tours__text">Immerse yourself in the awe-inspiring architecture and vibrant culture of Samarkand. Our expert guides will take you on a journey through the city's rich history and hidden gems, ensuring an unforgettable experience.</p>
-            <div class="row">
-
-              <div class="col-6 text-start">
-                <i class="bi bi-book"></i>
-              <h3>Architectural Marvels</h3>
-              <p>Marvel at the intricate tilework and grandeur of iconic landmarks like Registan Square.</p>
-              </div>
-
-              <div class="col-6 text-start">
-                <i class="bi bi-book"></i>
-              <h3>Cultural Delights</h3>
-              <p>Indulge in the flavors of traditional Uzbek cuisine and experience the warmth of local hospitality.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col col-md-6">
-            <img src="./assets/images/Samarkand/Samarkand-unsplash-1.jpg" class="d-block mx-lg-auto img-fluid rounded-3" alt="Bootstrap Themes" loading="lazy">
-
-          </div>
-         </div>
-      </div>
-
-   <!--Header picture Discover the Rich History and Beauty of Bukhara on our Guided Tours-->
-           
-   <div class="container text-center mt-5">
-    <div class="row">
-      <div class="col col-md-6 col-sm-12 text-start">
-        <h2 class="guided-tours__header fw-bold text-uppercase">Discover the Rich History and Beauty of Bukhara on our Guided Tours</h2>
-        <p class="guided-tours__text">Immerse yourself in the ancient city of Bukhara, known for its stunning architecture, vibrant bazaars, and fascinating history. Our expert guides will take you on a journey through time, showcasing the city's iconic landmarks and hidden gems.</p>
-      </div>
-      
-      <div class="col-12 col-md-6">
-        <img src="./assets/images/Bukhara/Bukhara-unsplash-1.jpg" class="d-block mx-lg-auto img-fluid rounded-3" alt="Bootstrap Themes" loading="lazy">
-      </div>
-    </div>
-  </div>
-
-  <!-- GUEST REVIEWS-->
-
-  <div class="container mt-5">
-    <div class="row">
-      <div class="col col-xl-8 col-s-12">
-        <h2>Guest Reviews</h2>
-        <p>Read what our previous guests have to say.</p>
-      </div>
-    </div>
-    <div class="col-4">
-    </div>
-  </div>
-
-  <div class="container mt-3">
-    <div class="row">
-      <div class="col-6">
-        <div class="rating">
-          <i class="bi bi-star-fill"></i>
-          <i class="bi bi-star-fill"></i>
-          <i class="bi bi-star-fill"></i>
-          <i class="bi bi-star-fill"></i>
-          <i class="bi bi-star-fill"></i>
+        <div id="stops"></div>
+        <div class="panel">
+          <h3 class="h6" id="add-title">Add a city</h3>
+          <div class="add-cities" id="add-cities" role="group" aria-labelledby="add-title"></div>
         </div>
-        <p>Kristina's tours were absolutely amazing! She showed us the best of Tashkent.</p>
-        <p>Some Client</p>
-        
-      </div>
-    
-    <div class="col-6">
-      <div class="rating">
-        <i class="bi bi-star-fill"></i>
-        <i class="bi bi-star-fill"></i>
-        <i class="bi bi-star-fill"></i>
-        <i class="bi bi-star-fill"></i>
-        <i class="bi bi-star-fill"></i>
-      </div>
-      <p>I had a fantastic time exploring Samarkand with Kristina. Highly recommended!</p>
-      <p>Some Client</p>
-    </div>
-  </div>
-  </div>
-
-  <div class="container mt-3">
-    <div class="row">
-      <div class="col-6">
-        <div class="rating">
-          <i class="bi bi-star-fill"></i>
-          <i class="bi bi-star-fill"></i>
-          <i class="bi bi-star-fill"></i>
-          <i class="bi bi-star-fill"></i>
-          <i class="bi bi-star-fill"></i>
+        <div class="panel" id="options">
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="opt-hotels"><label class="form-check-label" for="opt-hotels">Kristina books my hotels</label></div>
+          <div class="form-check" id="row-last"><input class="form-check-input" type="checkbox" id="opt-last"><label class="form-check-label" for="opt-last">Include a hotel for the night after the last day</label></div>
+          <div class="form-check" id="row-return"><input class="form-check-input" type="checkbox" id="opt-return"><label class="form-check-label" for="opt-return">Take the train back to Tashkent at the end</label></div>
         </div>
-        <p>Kristina's tours were absolutely amazing! She showed us the best of Tashkent.</p>
-        <p>Some Client</p>
-        
+        <p id="notice" class="notice" role="status" aria-live="polite"></p>
       </div>
-    
-    <div class="col-6">
-      <div class="rating">
-        <i class="bi bi-star-fill"></i>
-        <i class="bi bi-star-fill"></i>
-        <i class="bi bi-star-fill"></i>
-        <i class="bi bi-star-fill"></i>
-        <i class="bi bi-star-fill"></i>
-      </div>
-      <p>I had a fantastic time exploring Samarkand with Kristina. Highly recommended!</p>
-      <p>Some Client</p>
-    </div>
-  </div>
-  </div>
-
-   <!--Summary of the first 3 Elements-->
-           
-   <div class="container text-center mt-5">
-    <div class="row">
-      <div class="col-12 col-md-6 col-sm-12 text-start">
-        <h3 class="fw-bold text-uppercase">Experience Tashkent with Kristina</h3>
-        <p class="">As a local expert in Tashkent, Kristina Smorodina offers customizable tours tailored to your preferences. With her language support, you can explore the city with ease and immerse yourself in the rich culture of Uzbekistan.</p>
-        <h3 class="fw-bold text-uppercase">Discover Samarkand with Kristina</h3>
-        <p class="">With Kristina as your guide, you can discover the wonders of Samarkand. Experience the stunning architecture, vibrant markets, and fascinating history of this ancient city, all while receiving personalized attention and expert knowledge.</p>
-        <h3 class="fw-bold text-uppercase">Explore Bukhara with Kristina</h3>
-        <p class="">Kristina Smorodina invites you to explore the enchanting city of Bukhara. From its UNESCO World Heritage sites to its bustling bazaars, she will ensure you have an unforgettable experience filled with local insights and hidden gems.</p>
-      </div>
-      
-      <div class="col-12 col-md-6">
-        <img src="./assets/images/Samarkand/Samarkand-unsplash-2.jpg" class="d-block mx-lg-auto img-fluid rounded-3" alt="Bootstrap Themes" loading="lazy">
+      <div class="col-lg-5">
+        <div class="summary" id="summary"></div>
       </div>
     </div>
-  </div>
+  </section>
 
+  <section class="section tinted" id="hotels">
+    <div class="container">
+      <h2>Hotels Kristina knows</h2>
+      <p class="lead-text">Kristina inspects hotels professionally. Pick the one you like. She checks whether there is room for your group and suggests an alternative if it is full.</p>
+      <p class="socials">See more on
+        <a href="https://www.youtube.com/@revizorsmorodina" target="_blank" rel="noopener"><i class="bi bi-youtube" aria-hidden="true"></i> YouTube</a>
+        <a href="https://www.instagram.com/revizor.smorodina" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a>
+      </p>
+      <div class="filter" id="hotel-filter" role="group" aria-label="Filter hotels by city"></div>
+      <div class="row g-4" id="hotel-list"></div>
+    </div>
+  </section>
 
-  <div class="container mt-5 fw-bold">
-    <div class="row">
-      <div class="col col-xl-8 col-s-12">
-        <h2>Contact Kristina</h2>
-        <p>For tour inquiries, please fill out the form below.</p>
+  <section class="container section" id="about">
+    <div class="row gy-4 gx-lg-5 align-items-center">
+      <div class="col-lg-5"><img class="photo" src="assets/web/kristina.jpg" alt="Kristina Smorodina in a green ikat jacket" loading="lazy"></div>
+      <div class="col-lg-7">
+        <h2>About Kristina</h2>
+        <p class="lead-text">Kristina Smorodina is a tour guide and hotel tester in Uzbekistan. She shows guests around Tashkent for a day, or travels with solo travellers and groups from city to city.</p>
+        <p>On YouTube, Instagram and Telegram she publishes room tours and hotel inspections, mostly in Russian.</p>
+        <p class="socials">
+          <a href="https://www.youtube.com/@revizorsmorodina" target="_blank" rel="noopener"><i class="bi bi-youtube" aria-hidden="true"></i> YouTube</a>
+          <a href="https://www.instagram.com/kris_smorodina" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i> kris_smorodina</a>
+          <a href="https://www.instagram.com/revizor.smorodina" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i> revizor.smorodina</a>
+          <a href="https://t.me/revizorsmorodina" target="_blank" rel="noopener"><i class="bi bi-telegram" aria-hidden="true"></i> Telegram channel</a>
+        </p>
       </div>
     </div>
-    <div class="col-4">
-    </div>
-  </div>
+  </section>
 
-  <div class="container text-center mt-3">
-    <div class="row">
-      <div class="col col-md-4 col-sm-12 text-start list-unstyled">
-        <h3 class="fw-bold text-uppercase">Email and Socials</h3>
-        <p class="">Send us an email</p>
-        <p class="">hello@relume.io</p>
-        <li class="ms-3">Telegram <a class="text-body-secondary" href="https://t.me/revizorsmorodina"><i class="bi bi-telegram"></i><svg class="bi" width="24" height="24"><use xlink:href="#telegram"></use></svg></a></li>
-      <li class="ms-3">Instagram <a class="text-body-secondary" href="https://www.instagram.com/kris_smorodina/?next=%2F"><i class="bi bi-instagram"></i><svg class="bi" width="24" height="24"><use xlink:href="#instagram"></use></svg></a></li>
-        <h3 class="fw-bold text-uppercase">Phone</h3>
-        <p class="">Call us today</p>
-        <p class="">+1 (555) 000-0000</p>
-        <h3 class="fw-bold text-uppercase">Office</h3>
-        <p class="">123 Sample St, Tashkent, Uzbekistan</p>
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2>Ask Kristina</h2>
+      <p class="lead-text">Built a trip? Send it from the planner. For anything else, write to her directly.</p>
+      <a class="btn btn-main btn-lg" id="contact-telegram" target="_blank" rel="noopener"><i class="bi bi-telegram" aria-hidden="true"></i> Message on Telegram</a>
     </div>
-      
-      <div class="col col-md-8">
-        <img src="./assets/images/contact-us-unsplash.jpg" class="d-block mx-lg-auto img-fluid rounded-3" alt="Bootstrap Themes" loading="lazy">
-      </div>
-    </div>
-  </div>
+  </section>
+</main>
+<footer class="container">© Silk Road Kristina</footer>
 
-    
-  </main>
-  <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
-    <div class="col-md-4 d-flex align-items-center">
-      <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1">
-        <svg class="bi" width="30" height="24"><use xlink:href="#bootstrap"></use></svg>
-      </a>
-      <span class="mb-3 mb-md-0 text-body-secondary">© 2024 Silk Road Kristina, Inc</span>
-    </div>
-
-    <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
-      <li class="ms-3"><a class="text-body-secondary" href="https://t.me/revizorsmorodina"><i class="bi bi-telegram"></i><svg class="bi" width="24" height="24"><use xlink:href="#telegram"></use></svg></a></li>
-      <li class="ms-3"><a class="text-body-secondary" href="https://www.instagram.com/kris_smorodina/?next=%2F"><i class="bi bi-instagram"></i><svg class="bi" width="24" height="24"><use xlink:href="#instagram"></use></svg></a></li>
-      <li class="ms-3"><a class="text-body-secondary" href="#"><i class="bi bi-facebook"></i><svg class="bi" width="24" height="24"><use xlink:href="#facebook"></use></svg></a></li>
-    </ul>
-  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+<script src="js/data.js"></script>
+<script src="js/planner.js"></script>
+<script src="js/app.js"></script>
+</body>
 </html>
-
