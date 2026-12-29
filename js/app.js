@@ -90,7 +90,7 @@ function drawHotels() {
       <div class="tile-body">
         ${h.recommended ? `<span class="badge-rec"><i class="bi bi-star-fill" aria-hidden="true"></i> Recommended by Kristina</span>` : ""}
         <h3 class="card-title h5">${esc(h.name)}</h3>
-        ${h.quote ? `<blockquote>“${esc(h.quote)}”</blockquote><p class="source">Kristina on <a href="https://t.me/revizorsmorodina/${h.post}" target="_blank" rel="noopener">Telegram</a>, translated from Russian</p>` : `<p class="source">Kristina's review is in the video, in Russian.</p>`}
+        ${h.quote ? `<blockquote>${esc(h.quote)}</blockquote><p class="source">Summarised from Kristina's <a href="https://t.me/revizorsmorodina/${h.post}" target="_blank" rel="noopener">Telegram post</a> in Russian</p>` : `<p class="source">Kristina's review is in the video, in Russian.</p>`}
         <button class="btn btn-line" data-hotel="${h.id}" aria-pressed="${chosen}">${chosen ? "In your trip" : "Choose for my trip"}</button>
       </div></article></div>`;
   }).join("");

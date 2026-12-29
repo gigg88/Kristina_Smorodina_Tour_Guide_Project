@@ -97,7 +97,7 @@ const CITIES = {
 };
 
 // video: id of Kristina's own YouTube review
-// quote: her words from her Telegram channel, translated from Russian; post: number of that post
+// quote: short English summary of her Telegram post, in her voice; post: number of that post
 // recommended: true only where she has recommended the hotel herself
 // photo: path to a picture, from her Telegram channel or her video; without one a pattern is shown
 const HOTELS = [
